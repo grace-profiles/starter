@@ -2,7 +2,7 @@
                       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
 <head>
-    <title>4 Profile Info 2024.2.0</title>
+    <title>4 Profile Info 2024.2.1-SNAPSHOT</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <link rel="stylesheet" href="../css/main.css" type="text/css" media="screen, print" title="Style" charset="utf-8"/>
     <link rel="stylesheet" href="../css/pdf.css" type="text/css" media="print" title="PDF" charset="utf-8"/>
@@ -84,7 +84,7 @@ function addJsClass() {
                 <div class="project">
                     <h1>4 Profile Info</h1>
 
-                    <p><strong>Version:</strong> 2024.2.0</p>
+                    <p><strong>Version:</strong> 2024.2.1-SNAPSHOT</p>
                 </div>
 
                 
@@ -110,23 +110,55 @@ function addJsClass() {
 <div class="listingblock">
 <div class="content">
 <pre class="CodeRay highlight"><code data-lang="console">Profile: starter
-Version: 2024.2.0
-Extends:
+Version: 2024.2.1-SNAPSHOT
+Extends: base
 Description: Profile for getting start to create anything you like
 
 Provided Commands:
 ----------------------------------------------------------------------------------------------------
 Name                           Description
 ----------------------------------------------------------------------------------------------------
+about                          About your application's environment
+assemble                       Creates a JAR or WAR archive for production deployment
+bug-report                     Creates a zip file that can be attached to issue reports for the current project [deprecated]
+clean                          Cleans a Grace application's compiled sources
+compile                        Compiles a Grace application
+console                        Runs the Grace interactive console
+create-command                 Creates an Application Command
+create-domain-class            Creates a Domain Class
+create-plugin                  Creates a Dynamic Plugin
+create-script                  Creates a Groovy Script
+create-unit-test               Creates a Unit Test
+dependency-report              Prints out the Grace application's dependencies [deprecated]
+package                        Packages a Grace application
+run-app                        Runs a Grace application
+run-command                    Executes Grace commands
+run-script                     Executes Groovy scripts in a Grace context
+shell                          Runs the Grace interactive shell
+stats                          Prints statistics about the project
+stop-app                       Stops the running Grace application
+test-app                       Runs the applications tests
 
 Provided Features:
 ----------------------------------------------------------------------------------------------------
 Name                           Required  Defaults  Description
-----------------------------------------------------------------------------------------------------</code></pre>
+----------------------------------------------------------------------------------------------------
+asset-pipeline                                     Adds support for the Asset Pipeline to the Grace project
+async                                              Adds support for the Grace Async
+cache                                              Adds support for the Grace Cache abstraction
+database-migration                                 Adds support for Grace Database Migration Plugin
+events                                             Adds support for the Grace EventBus abstraction
+geb                                                Adds Apache Geb 8.0, Selenium WebDriver 4.x to run functional tests
+gsp                                                Adds support for GSP to the project
+hibernate                                          Adds GORM for Hibernate to the project
+mongodb                                            Adds GORM for MonogoDB to the project
+rest                                               Adds support for JSON and Markup Views to the project</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>As you see that, <code>starter</code> doesn&#8217;t provides any commands and features, but you can use <a href="https://github.com/grace-templates">Application Templates</a>.</p>
+<p>As you see that, <code>starter</code> extends the commands and features provided by <code>base</code>,
+you can use <code>starter</code> to generate a minimal app without any features,
+you can also use <a href="https://github.com/grace-templates">Application Templates</a> to provide more features.</p>
 </div>
 <div class="paragraph">
 <p>Application Templates are as same as the templates in the profile, but it allow to use Groovy scripts.</p>
