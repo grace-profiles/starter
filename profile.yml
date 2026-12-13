@@ -1,14 +1,23 @@
 description: Profile for getting start to create anything you like
 skeleton:
+    executable: ["**/gradlew*", "**/grailsw*"]
+    binaryExtensions: ["png", "gif", "jpg", "jpeg", "ico", "icns", "pdf", "zip", "jar", "class"]
     excludes:
         - app/i18n/*.properties
         - app/conf/spring/**
+repositories:
+    - "mavenCentral()"
 build:
+    repositories:
+        - "mavenCentral()"
+        - "gradlePluginPortal()"
     plugins:
         - org.graceframework.grace-app
     excludes:
         - org.graceframework.grace-core
 dependencies:
+    - scope: build
+      coords: "org.graceframework:grace-gradle-plugin:@grace.version@"
     - scope: console
       coords: "org.graceframework:grace-console"
     - scope: compile
@@ -17,3 +26,5 @@ dependencies:
       coords: "org.graceframework:grace-boot-plugin"
     - scope: compile
       coords: "org.springframework.boot:spring-boot-starter-web"
+    - scope: testCompile
+      coords: "org.graceframework:grace-boot-test"
