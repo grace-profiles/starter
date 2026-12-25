@@ -1,3 +1,4 @@
+grailsVersion: 2025.0.0-M1 > *
 description: Profile for getting start to create anything you like
 skeleton:
     executable: ["**/gradlew*", "**/grailsw*"]
